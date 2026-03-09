@@ -11,5 +11,6 @@ foreach ($users as $user) {
     $age += $user['age'];
 }
 
-echo "Средний возраст пользователей = " . $age / 2;
+
+echo "Средний возраст пользователей = " . $age / count($users);
 ?>
